@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="kk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>&#x421;&#x442;&#x443;&#x434;&#x435;&#x43D;&#x442; &#x49B;&#x43E;&#x441;&#x443; — Студенттер тізілімі</title>
+    <link rel="stylesheet" href="../wwwroot/lib/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<header class="border-bottom bg-white">
+    <nav class="container d-flex flex-wrap align-items-center gap-3 py-3" aria-label="Негізгі мәзір">
+        <a class="fw-bold text-decoration-none" href="/">Студенттер тізілімі</a>
+        <a href="/Students">Тізім</a>
+            <span class="text-secondary">&#x4D8;&#x43A;&#x456;&#x43C;&#x448;&#x456;</span>
+            <form method="post" action="/Account/Logout">
+                <button class="btn btn-outline-secondary btn-sm">Шығу</button>
+            </form>
+    </nav>
+</header>
+<main class="container py-4">
+    <h1>&#x421;&#x442;&#x443;&#x434;&#x435;&#x43D;&#x442; &#x49B;&#x43E;&#x441;&#x443;</h1>
+<form class="col-md-6" method="post" enctype="multipart/form-data" action="/Students/Create">
+    
+    <div class="mb-3"><label for="FirstName">&#x410;&#x442;&#x44B;</label><input class="form-control" type="text" data-val="true" data-val-length="The field &#x410;&#x442;&#x44B; must be a string with a maximum length of 80." data-val-length-max="80" data-val-required="&#x410;&#x442;&#x44B;&#x43D; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="FirstName" maxlength="80" name="FirstName" value="&#x416;&#x430;&#x440;&#x430;&#x43C;&#x441;&#x44B;&#x437; T08"><span class="text-danger field-validation-valid" data-valmsg-for="FirstName" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="LastName">&#x422;&#x435;&#x433;&#x456;</label><input class="form-control" type="text" data-val="true" data-val-length="The field &#x422;&#x435;&#x433;&#x456; must be a string with a maximum length of 80." data-val-length-max="80" data-val-required="&#x422;&#x435;&#x433;&#x456;&#x43D; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="LastName" maxlength="80" name="LastName" value="&#x414;&#x435;&#x43C;&#x43E;"><span class="text-danger field-validation-valid" data-valmsg-for="LastName" data-valmsg-replace="true"></span></div>
+    <div class="mb-3"><label for="Specialty">&#x41C;&#x430;&#x43C;&#x430;&#x43D;&#x434;&#x44B;&#x493;&#x44B;</label><input class="form-control" type="text" data-val="true" data-val-length="The field &#x41C;&#x430;&#x43C;&#x430;&#x43D;&#x434;&#x44B;&#x493;&#x44B; must be a string with a maximum length of 120." data-val-length-max="120" data-val-required="&#x41C;&#x430;&#x43C;&#x430;&#x43D;&#x434;&#x44B;&#x493;&#x44B;&#x43D; &#x435;&#x43D;&#x433;&#x456;&#x437;&#x456;&#x4A3;&#x456;&#x437;." id="Specialty" maxlength="120" name="Specialty" value="&#x411;&#x430;&#x493;&#x434;&#x430;&#x440;&#x43B;&#x430;&#x43C;&#x430;&#x43B;&#x44B;&#x49B; &#x438;&#x43D;&#x436;&#x435;&#x43D;&#x435;&#x440;&#x438;&#x44F;"><span class="text-danger field-validation-valid" data-valmsg-for="Specialty" data-valmsg-replace="true"></span></div>
+    <div class="mb-3">
+        <label for="Avatar">&#x410;&#x432;&#x430;&#x442;&#x430;&#x440;</label>
+        <input class="form-control input-validation-error" type="file" accept="image/jpeg,image/png" aria-describedby="avatarHelp" id="Avatar" name="Avatar">
+        <small class="form-text" id="avatarHelp">JPEG немесе PNG, ең көбі 2 МБ.</small>
+        <span class="d-block text-danger field-validation-error" data-valmsg-for="Avatar" data-valmsg-replace="true">&#x422;&#x435;&#x43A; .jpg, .jpeg &#x43D;&#x435;&#x43C;&#x435;&#x441;&#x435; .png &#x43A;&#x435;&#x4A3;&#x435;&#x439;&#x442;&#x456;&#x43C;&#x434;&#x435;&#x440;&#x456; &#x49B;&#x430;&#x431;&#x44B;&#x43B;&#x434;&#x430;&#x43D;&#x430;&#x434;&#x44B;.</span>
+    </div>
+    <button class="btn btn-primary">Сақтау</button>
+    <a class="btn btn-outline-secondary" href="/Students">Бас тарту</a>
+</form>
+
+</main>
+ 
+
+ 
+</body>
+</html>
